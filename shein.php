@@ -9,8 +9,7 @@
  * Replace $AT below with a fresh SHEIN cookie AT value (from logged-in browser).
  */
 
-$AT = getenv('SHEIN_AT') ?: 'MDEwMDE.eyJiIjo3LCJnIjoxNzk4MDQ3MjMwLCJyIjoiMmhvYWhnIiwidCI6MiwibSI6NDAyMDM1ODEzMywibCI6MTc5ODA0NzIzMH0.affb15504de1ca0c.8aa0218cb461fd99511135c895e0df8bc3c95c535aafd37cf43a40e825eacd82';
-$BASE = 'https://api-shein.shein.com';
+$AT = getenv('SHEIN_AT') ?: '';
 $API  = $BASE . '/ugapi/oldUser/generalizationCall/tesla-api';
 $SITE = 'andshus';
 $ACT  = 'puppykeep1214';
